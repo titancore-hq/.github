@@ -1,10 +1,10 @@
-# Titanspan
+# Titancore
 
 **Engineer beyond limits.**
 
-Titanspan is an open-source, async-first Python application framework designed for building intelligent, scalable and high-performance systems.
+Titancore is an open-source, async-first Python application framework designed for building intelligent, scalable and high-performance systems.
 
-Built around expressive APIs, strong typing and convention over configuration, Titanspan brings web application development, agentic AI, stateful workflow orchestration, structured concurrency and high-throughput data processing together within a unified architecture.
+Built around expressive APIs, strong typing and convention over configuration, Titancore brings web application development, agentic AI, stateful workflow orchestration, structured concurrency and high-throughput data processing together within a unified architecture.
 
 Our mission is to make complex systems simpler to build, easier to maintain and effortless to extend.
 
@@ -12,7 +12,7 @@ Our mission is to make complex systems simpler to build, easier to maintain and 
 
 Modern applications demand more than traditional web infrastructure. They require intelligent automation, concurrent execution, distributed processing and the ability to operate efficiently at scale.
 
-Titanspan aims to provide a cohesive foundation for these demands without compromising developer experience, architectural integrity or performance.
+Titancore aims to provide a cohesive foundation for these demands without compromising developer experience, architectural integrity or performance.
 
 ## Areas of focus
 
@@ -44,17 +44,17 @@ We build upon proven technologies while maintaining a cohesive and independent f
 
 ## Projects
 
-### Titanspan Framework
+### Titancore Framework
 
 Our flagship project is a comprehensive Python application framework that aims to enable everything from conventional web applications to sophisticated intelligent and distributed systems.
 
-Titanspan is currently under active development.
+Titancore is currently under active development.
 
-[Explore the framework](https://github.com/titanspan/titanspan) · [Development roadmap](https://github.com/titanspan/titanspan/blob/main/ROADMAP.md) · [Discussions](https://github.com/titanspan/titanspan/discussions)
+[Explore the framework](https://github.com/titancore/titancore) · [Development roadmap](https://github.com/titancore/titancore/blob/main/ROADMAP.md) · [Discussions](https://github.com/titancore/titancore/discussions)
 
 ## Open source
 
-Titanspan is built on the belief that meaningful innovation thrives through collaboration, transparency and shared knowledge.
+Titancore is built on the belief that meaningful innovation thrives through collaboration, transparency and shared knowledge.
 
 We welcome contributions, constructive feedback, architectural discussions and collaboration from developers who share our passion for exceptional software engineering.
 
